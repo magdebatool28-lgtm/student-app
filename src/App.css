@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 25px;
+}
+
+.app h1 {
+  text-align: center;
+  font-size: 36px;
+  color: #1e3a8a;
+  margin-bottom: 35px;
+}
+
+/* Form */
+
+.student-form {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.student-form input {
+  flex: 1;
+  padding: 13px 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.student-form input:focus,
+.search-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+button {
+  border: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* Search */
+
+.search-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  margin-bottom: 25px;
+  background: white;
+}
+
+/* Statistics */
+
+.statistics {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.statistics h2 {
+  color: #1e3a8a;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.statistics p {
+  display: inline-block;
+  width: 24%;
+  padding: 15px;
+  margin-right: 1%;
+  background: #eff6ff;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+  color: #1e40af;
+}
+
+.statistics p:last-child {
+  margin-right: 0;
+}
+
+/* Student List */
+
+.student-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Student Card */
+
+.student-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  border-top: 4px solid #2563eb;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.student-card h3 {
+  color: #1e3a8a;
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.student-card p {
+  margin-bottom: 8px;
+  color: #4b5563;
+}
+
+.student-card strong {
+  display: block;
+  margin-top: 15px;
+  color: #111827;
+}
+
+.student-card button {
+  width: 100%;
+  margin-top: 15px;
+  background: #ef4444;
+}
+
+.student-card button:hover {
+  background: #dc2626;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+  .student-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .statistics p {
+    width: 48%;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 25px 15px;
+  }
+
+  .app h1 {
+    font-size: 28px;
+  }
+
+  .student-form {
+    flex-direction: column;
+  }
+
+  .student-list {
+    grid-template-columns: 1fr;
+  }
+
+  .statistics p {
+    width: 100%;
+    margin-right: 0;
+  }
+}
